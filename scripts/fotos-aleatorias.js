@@ -13,12 +13,14 @@
 //   tripa: true si en la foto se ve la tripa de la embarazada. NO lo escribas a mano: lo pone y lo quita solo detectar-tripa.mjs
 //     (se ejecuta al final de actualizar-fotos.bat) mirando las fotos que llevan "embarazo" en el nombre del archivo.
 //   NORMA DE LA TRIPA: las fotos con tripa: true solo pueden salir en el apartado Embarazo (data-tema="tripa")
-//   y nunca en Reportajes familiares (data-excluye="tripa"). En el resto de la web (portada, analógicas, carrusel) pueden salir.
+//   y nunca en Familia (data-excluye="tripa"). En el resto de la web (portada, carrusel) pueden salir.
 // Forma: un hueco con data-forma="vertical" (o "horizontal") en su <a class="foto-enlace"> solo recibe fotos verticales (u horizontales).
-// Toda la web es en blanco y negro: no hay regla de tono, todas las fotos son en blanco y negro.
+// La web mezcla fotos en blanco y negro y fotos en color (las que están en la carpeta fotos color/, que se reconocen solas por la ruta).
+// REGLA DE TONO: una página con data-tono="color" en el <body> solo usa fotos en color, y con data-tono="bn" solo en blanco y negro (bloques y carrusel).
+// Hoy: la portada y Fotos a color (familia.html) son "color"; Fotos en blanco y negro (por-que-blanco-y-negro.html) es "bn". Sin data-tono se mezclan.
 // Tema: un apartado con data-tema="rn" solo recibe fotos con rn: true, y uno con data-tema="tripa" solo fotos con tripa: true
 // (en familia.html: "Recién nacido" y "Embarazo"). Las fotos con rn o tripa SÍ pueden salir en los apartados sin tema.
-// Excluir: un apartado con data-excluye="tripa" nunca recibe fotos con tripa: true (en familia.html: "Reportajes familiares").
+// Excluir: un apartado con data-excluye="tripa" nunca recibe fotos con tripa: true (en familia.html: "Familia").
 // Las fotos tienen que ser 3:2, 2:3, 5:4 o 4:5. Se ven siempre enteras, sin recortar, con su formato.
 // El carrusel del pie de página lleva TODAS las fotos de esta lista (mezcladas en cada recarga), todas con la misma altura y cada una con su formato.
 // No sigue la regla de no repetir: es la galería completa, así que las fotos de los bloques también salen en él.
@@ -150,7 +152,64 @@
     { f: 'Sesión 4/Sesión 4 familia y embarazo autor(21).JPG', r: 0.8, alt: 'Detalle de las manos de una pareja entrelazadas' },
     { f: 'Sesión 4/Sesión 4 familia y embarazo autor(42).jpg', r: 0.8, alt: 'Mano con anillo de una mujer apoyada sobre su pierna' },
     { f: 'Sesión 2/Sesión 2 familia autor (31).JPG', r: 1.25, alt: 'Manita de un bebé agarrada al dedo de un adulto' },
-    { f: 'Sesión 2/Sesión 2 familia autor (42).JPG', r: 1.25, alt: 'Detalle de la nariz y la boca de un bebé' }
+    { f: 'Sesión 2/Sesión 2 familia autor (42).JPG', r: 1.25, alt: 'Detalle de la nariz y la boca de un bebé' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (1).jpg', r: 1.5, alt: 'Bebé con ropa de cuadros vichy tumbado boca abajo sobre una alfombra de pelo, con una persona que le besa la cabeza' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (2).jpg', r: 1.5, alt: 'Niño pequeño tumbado sobre una manta granate, mirando hacia arriba con camisa de rayas lila' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (3).jpg', r: 1.5, alt: 'Bebé tumbado sobre una alfombra de pelo, con chaleco de cuadros vichy, mirando hacia arriba' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (4).JPG', r: 1.5, alt: 'Dos niños en el parque: un niño gritando con la boca abierta y una niña con vestido rojo y los brazos en alto' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (5).jpg', r: 0.6667, alt: 'Una madre tumbada ríe con su hija, que se inclina sobre ella' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (6) versión anterior.JPG', r: 0.6667, alt: 'Manos de unos niños cogiendo manzanas de un cubo de madera' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (7).JPG', r: 0.6667, alt: 'Niño pequeño con camisa de rayas que sostiene una manzana y la mira sonriendo, en el parque' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (8) copia ligera.JPG', r: 0.6667, alt: 'Niño pequeño con camisa de rayas que sostiene una manzana y la mira sonriendo, en el parque' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (9).JPG', r: 1.5, alt: 'Bebé tumbado sobre una alfombra de pelo con chaleco de cuadros vichy, mirando hacia arriba' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (11).JPG', r: 0.6667, alt: 'Una niña y un niño besan las mejillas de un bebé con peto de cuadros vichy, rodeado de manzanas' },
+    { f: 'fotos color/Sesión 1/Familia sesion 1 (12) copia ligera.JPG', r: 0.6667, alt: 'Una niña y un niño besan las mejillas de un bebé con peto de cuadros vichy, rodeado de manzanas' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (2).jpg', r: 1.5, alt: 'Bebé dormido con un lazo blanco, arropado con una manta clara' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (3).jpg', r: 0.6667, alt: 'Una madre con camisa de cuadros sostiene a su bebé en brazos, con la mirada baja, en el bosque' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (4).JPG', r: 1.5, alt: 'Una madre sonríe mirando a su bebé, que lleva un lazo blanco y está en sus brazos, en el bosque' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (5).jpg', r: 0.6667, alt: 'Un padre sonríe mirando a su bebé, que lleva un lazo blanco y mira a cámara' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (6).jpg', r: 1.5, alt: 'Manos de un adulto sujetando a un bebé vestido de rosa, junto al collar de la madre' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (7).jpg', r: 1.5, alt: 'Bebé tumbado sobre una manta de retales de colores, con un lazo blanco y el puño levantado' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (8).jpg', r: 1.5, alt: 'Bebé con un lazo blanco sobre una manta de retales, con la mano de un adulto acercándose' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (9).jpg', r: 1.5, alt: 'Una madre mira a su bebé, que lleva un lazo blanco y mira a cámara, en brazos' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (11).jpg', r: 1.5, alt: 'Pie de un bebé con calcetín blanco, sujeto por la mano de un adulto' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (13).jpg', r: 1.5, alt: 'Una pareja mira a su bebé en brazos mientras la madre le besa la frente' },
+    { f: 'fotos color/Sesión 2/Familia sesión 2 (14).jpg', r: 1.5, alt: 'Un abuelo con gafas sonríe mirando a un bebé dormido con un lazo blanco en sus brazos' },
+    { f: 'fotos color/Sesión 3/Familia y RN sesión 3 (1).jpg', r: 1.5, alt: 'Manos de un adulto con anillo sobre la manita de un recién nacido con jersey de punto' },
+    { f: 'fotos color/Sesión 3/Familia y RN sesión 3 (2).jpg', r: 1.5, alt: 'Recién nacido con la mano en la boca, junto a la mano de su madre con anillo' },
+    { f: 'fotos color/Sesión 3/Familia y RN sesión 3 (3).jpg', r: 1.5, alt: 'Recién nacido dormido con jersey de punto junto a una ventana, con la mano de su madre' },
+    { f: 'fotos color/Sesión 3/Familia y RN sesión 3 (4).jpg', r: 1.5, alt: 'Recién nacido dormido, con la mano de su madre sobre su pecho' },
+    { f: 'fotos color/Sesión 3/Familia y RN sesión 3 (5).jpg', r: 1.5, alt: 'Perfil de un recién nacido dormido con jersey de punto, en penumbra' },
+    { f: 'fotos color/Sesión 3/Familia y RN sesión 3 (6).jpg', r: 0.6667, alt: 'Detalle de la oreja y el pelo de un recién nacido con jersey de punto' },
+    { f: 'fotos color/Sesión 3/Familia y RN sesión 3 (7).jpg', r: 1.5, alt: 'Recién nacido con el ceño fruncido, apoyado sobre un brazo y mirando a cámara' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (1).JPEG', r: 1.5, alt: 'Bebé tumbado sobre una manta de retales de colores, con un lazo blanco y el puño levantado' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (2).JPEG', r: 1.5, alt: 'Manos de un adulto sujetando a un bebé vestido de rosa, junto al collar de la madre' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (2).JPG', r: 1.5, alt: 'Mano de un niño acercando una cinta al hocico de un cordero de peluche' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (3).JPEG', r: 1.5, alt: 'Bebé con un lazo blanco sobre una manta de retales, con las manos de un adulto a su alrededor' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (5).JPG', r: 1.5, alt: 'Bebé dormido con un lazo blanco, arropado con una manta clara' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (9).JPG', r: 1.5, alt: 'Bebé con ropa de cuadros vichy tumbado boca abajo sobre una alfombra de pelo, con una persona que le besa la cabeza' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (10).JPG', r: 1.5, alt: 'Niño pequeño tumbado sobre una manta granate, mirando hacia arriba con camisa de rayas lila' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (20).JPG', r: 0.6667, alt: 'Niño pequeño de espaldas con camisa de cuadros azul, jugando entre hojas secas' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (21).JPG', r: 1.5, alt: 'Bebé tumbado sobre una alfombra de pelo, con chaleco de cuadros vichy, mirando hacia arriba' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (25).jpg', r: 0.6667, alt: 'Una madre tumbada ríe con su hija, que se inclina sobre ella' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (27).jpg', r: 0.6667, alt: 'Un padre sonríe mirando a su bebé, que lleva un lazo blanco y mira a cámara' },
+    { f: 'fotos color/Sesión 3/Sesion 3 (28).jpg', r: 1.5, alt: 'Una madre mira a su bebé, que lleva un lazo blanco y mira a cámara, en brazos' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (1).JPG', r: 1.5, tripa: true, alt: 'Manos sobre la tripa de una embarazada con chaqueta vaquera' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (3).JPG', r: 1.5, alt: 'Pareja a punto de besarse en el parque, él sujetándole la nuca' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (5).jpg', r: 1.5, alt: 'Pareja abrazada en el parque, él besa la frente de ella, que sonríe' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (6).JPG', r: 1.5, tripa: true, alt: 'Embarazada con las manos sobre la tripa, con la sombra de una flor' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (7).JPG', r: 1.5, alt: 'Un hombre besa la mejilla de su pareja, que mira a cámara sonriendo' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (8).JPG', r: 1.5, alt: 'Pareja a punto de besarse a contraluz, al atardecer' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (10).JPG', r: 1.5, alt: 'Pareja sonriéndose en el parque, ella con pendientes grandes y él con camisa vaquera' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (11).JPG', r: 1.5, tripa: true, alt: 'Manos de una pareja sobre la tripa de una embarazada' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (13).JPG', r: 1.5, tripa: true, alt: 'Embarazada sentada en la hierba con las manos sobre la tripa, al atardecer' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (16).JPG', r: 1.5, alt: 'Manos entrelazadas de una pareja a contraluz' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (18).JPG', r: 1.5, alt: 'Pareja abrazada en el parque, ella sonriendo con los ojos cerrados' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (19).JPG', r: 1.5, alt: 'Pareja bailando abrazada entre árboles, al atardecer' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (21).JPG', r: 1.5, alt: 'Pareja bailando y girando en el parque, con el pelo de ella al vuelo' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (24).JPG', r: 1.5, tripa: true, alt: 'Manos de una pareja formando un corazón sobre la tripa de una embarazada' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (26).JPG', r: 0.6667, alt: 'Una mujer ríe con la cara hacia arriba y las manos juntas con las de su pareja' },
+    { f: 'fotos color/Sesión 4/Sesion familia y embarazo 4 (28).JPG', r: 1.5, alt: 'Pareja abrazada al atardecer, él sonriendo sobre el hombro de ella' }
   ];
 
   // una foto es vertical si es más alta que ancha (r < 1); si falta r, se supone 3:2
@@ -158,6 +217,7 @@
     if (!f.r) f.r = 1.5;
     f.vertical = f.r < 1;
     var nombre = f.f.split('/').pop();
+    if (/^fotos color\//.test(f.f)) f.color = true;                                          // foto en color: se deduce de estar en la carpeta fotos color/
     if (/ RN /.test(nombre)) f.rn = true;                                                    // recién nacido: se deduce del nombre
     if (/autor/i.test(nombre.normalize('NFD').replace(/[\u0300-\u036f]/g, ''))) f.autor = true;   // fotografía de autor: se deduce del nombre
   });
@@ -193,6 +253,11 @@
       galeria.appendChild(figura);
     });
   });
+
+  // data-tono en el <body>: "color" = la página solo usa fotos en color (bloques y carrusel); "bn" = solo en blanco y negro; sin él, se mezclan
+  var tonoPagina = document.body.getAttribute('data-tono');
+  if (tonoPagina === 'color') fotos = fotos.filter(function (f) { return f.color; });
+  if (tonoPagina === 'bn') fotos = fotos.filter(function (f) { return !f.color; });
 
   // carrusel del pie: una foto por cada foto de la lista, en orden aleatorio
   var ordenCarrusel = fotos.slice().sort(function () { return Math.random() - 0.5; });
@@ -254,7 +319,7 @@
     var tema = temaDe(img);
     if (tema === 'rn' && !f.rn) return false;                 // "Recién nacido": solo fotos con RN en el nombre
     if (tema === 'tripa' && !f.tripa) return false;           // "Embarazo": solo fotos donde se ve la tripa
-    if (excluyeDe(img) === 'tripa' && f.tripa) return false;  // "Reportajes familiares": nunca fotos con la tripa
+    if (excluyeDe(img) === 'tripa' && f.tripa) return false;  // "Familia": nunca fotos con la tripa
     return true;
   }
 

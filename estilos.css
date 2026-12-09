@@ -1040,6 +1040,20 @@ h2 {
   margin-top: 2rem;
 }
 
+/* Texto y precios dentro de un apartado de fotos (Fotos analógicas, en Fotos a color): pegados al título y con aire respecto a las fotos */
+.apartado > .seccion.detalle-servicio {
+  padding-top: 0;
+  padding-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.cuadricula + .seccion.detalle-servicio {
+  padding-top: clamp(2rem, 5vw, 4rem);
+}
+
+.seccion.preguntas + .apartado {
+  margin-top: 3rem;                      /* hueco entre el texto y el mosaico de fotos de debajo */
+}
+
 .seccion.preguntas > p:last-child {
   margin-bottom: 0;
 }
