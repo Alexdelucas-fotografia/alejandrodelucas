@@ -21,8 +21,8 @@
   <script>
     // INTRO: la primera vez que se abre la portada en una visita se ve una foto a pantalla completa con la firma.
     // No sale si el visitante ya la vio en esta visita ni si tiene activada la opción de menos movimiento.
-    // Para cambiar la foto, cambia esta ruta (la ruta de la foto, dentro de fotos/web/Familia/). En la portada solo van fotos en color (las de fotos/web/Familia/fotos color/).
-    window.introFoto = 'fotos/web/Familia/fotos color/Sesi\u00f3n 3/Familia y RN sesi\u00f3n 3 (4).jpg';
+    // Para cambiar la foto, cambia esta ruta (la ruta de la foto, dentro de fotos/web/Familia/). La foto de la intro es en blanco y negro; las fotos de la cuadrícula y del carrusel de la portada son solo en color.
+    window.introFoto = 'fotos/web/Familia/Sesi\u00f3n 3/Sesi\u00f3n 3 Familia y RN autor (22).jpg';
     try {
       var forzar = /[?&]intro(=|&|$)/.test(location.search);   // abrir la portada con ?intro (por ejemplo http://localhost:8080/?intro) fuerza que salga la intro
       if ((forzar || !sessionStorage.getItem('intro-vista')) && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -95,9 +95,9 @@
     <!-- Tres botones, uno debajo de otro y a todo el ancho, separados por líneas negras: cada uno es un enlace a su página.
          Solo texto grande, sin fotos. Para cambiar el grosor de las líneas, mira --borde en estilos.css -->
     <section class="bloque-dividido">
-      <a class="bloque-mitad" href="pages/familia.html">Fotos a color</a>
-      <a class="bloque-mitad" href="pages/por-que-blanco-y-negro.html">Fotos en blanco y negro</a>
-      <a class="bloque-mitad" href="pages/fotografia-de-autor.html">Fotos de autor</a>
+      <a class="bloque-mitad" href="pages/familia.html">Reportajes a color</a>
+      <a class="bloque-mitad" href="pages/por-que-blanco-y-negro.html">Reportajes en blanco y negro</a>
+      <a class="bloque-mitad" href="pages/fotografia-de-autor.html">Fotografía de autor</a>
     </section>
 
     <!-- CONTACTO -->

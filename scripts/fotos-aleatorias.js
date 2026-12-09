@@ -17,7 +17,7 @@
 // Forma: un hueco con data-forma="vertical" (o "horizontal") en su <a class="foto-enlace"> solo recibe fotos verticales (u horizontales).
 // La web mezcla fotos en blanco y negro y fotos en color (las que están en la carpeta fotos color/, que se reconocen solas por la ruta).
 // REGLA DE TONO: una página con data-tono="color" en el <body> solo usa fotos en color, y con data-tono="bn" solo en blanco y negro (bloques y carrusel).
-// Hoy: la portada y Fotos a color (familia.html) son "color"; Fotos en blanco y negro (por-que-blanco-y-negro.html) es "bn". Sin data-tono se mezclan.
+// Hoy: la portada y Reportajes a color (familia.html) son "color"; Reportajes en blanco y negro (por-que-blanco-y-negro.html) es "bn". Sin data-tono se mezclan.
 // Tema: un apartado con data-tema="rn" solo recibe fotos con rn: true, y uno con data-tema="tripa" solo fotos con tripa: true
 // (en familia.html: "Recién nacido" y "Embarazo"). Las fotos con rn o tripa SÍ pueden salir en los apartados sin tema.
 // Excluir: un apartado con data-excluye="tripa" nunca recibe fotos con tripa: true (en familia.html: "Familia").
