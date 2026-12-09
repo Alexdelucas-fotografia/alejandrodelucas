@@ -6,7 +6,7 @@
 
   <!-- Lo que sale en la pestaña del navegador y en Google -->
   <title>Alejandro de Lucas · Fotografía</title>
-  <meta name="description" content="Fotografía de familia y fotos analógicas de Alejandro de Lucas.">
+  <meta name="description" content="Fotografía de familia, pareja y embarazo de Alejandro de Lucas.">
 
   <!-- Tipo de letra de los títulos: está en la carpeta fuentes/ (no se pide a Google). El texto usa Helvetica -->
   <link rel="preload" href="fuentes/libre-baskerville-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -21,8 +21,8 @@
   <script>
     // INTRO: la primera vez que se abre la portada en una visita se ve una foto a pantalla completa con la firma.
     // No sale si el visitante ya la vio en esta visita ni si tiene activada la opción de menos movimiento.
-    // Para cambiar la foto, cambia esta ruta (la ruta de la foto, dentro de fotos/web/Familia/).
-    window.introFoto = 'fotos/web/Familia/Sesi\u00f3n 3/Sesi\u00f3n 3 Familia y RN autor (22).jpg';
+    // Para cambiar la foto, cambia esta ruta (la ruta de la foto, dentro de fotos/web/Familia/). En la portada solo van fotos en color (las de fotos/web/Familia/fotos color/).
+    window.introFoto = 'fotos/web/Familia/fotos color/Sesi\u00f3n 3/Familia y RN sesi\u00f3n 3 (4).jpg';
     try {
       var forzar = /[?&]intro(=|&|$)/.test(location.search);   // abrir la portada con ?intro (por ejemplo http://localhost:8080/?intro) fuerza que salga la intro
       if ((forzar || !sessionStorage.getItem('intro-vista')) && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -38,7 +38,7 @@
     window.addEventListener("pageshow", function () { window.scrollTo(0, 0); });
   </script>
 </head>
-<body class="zara">
+<body class="zara" data-tono="color">
 
   <!-- INTRO (solo se ve la primera vez; ver estilos.css y script.js). La foto y la firma las pone script.js -->
   <div id="intro" aria-hidden="true">
@@ -60,24 +60,24 @@
 
     <div class="cuadricula">
       <div class="fila">
-        <a class="foto-enlace" style="--r:1.25" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Pies de un recién nacido sujetos por las manos de sus padres. Abrir el Instagram de Alejandro de Lucas"><img src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(7).jpg" alt="Pies de un recién nacido sujetos por las manos de sus padres"></a>
-        <a class="foto-enlace" style="--r:0.8" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Una madre besa a su recién nacido, con la manita del bebé en primer plano. Abrir el Instagram de Alejandro de Lucas"><img src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(18).jpg" alt="Una madre besa a su recién nacido, con la manita del bebé en primer plano"></a>
-        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Recién nacido dormido, con la mano de su madre sobre su pecho. Abrir el Instagram de Alejandro de Lucas"><img src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(2).jpg" alt="Recién nacido dormido, con la mano de su madre sobre su pecho"></a>
+        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Pareja a punto de besarse en el parque, él sujetándole la nuca. Abrir el Instagram de Alejandro de Lucas"><img src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%204/Sesion%20familia%20y%20embarazo%204%20%283%29.JPG" alt="Pareja a punto de besarse en el parque, él sujetándole la nuca"></a>
+        <a class="foto-enlace" style="--r:0.6667" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Un padre sonríe mirando a su bebé, que lleva un lazo blanco y mira a cámara. Abrir el Instagram de Alejandro de Lucas"><img src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%203/Sesion%203%20%2827%29.jpg" alt="Un padre sonríe mirando a su bebé, que lleva un lazo blanco y mira a cámara"></a>
+        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Recién nacido dormido con jersey de punto junto a una ventana, con la mano de su madre. Abrir el Instagram de Alejandro de Lucas"><img src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%203/Familia%20y%20RN%20sesi%C3%B3n%203%20%283%29.jpg" alt="Recién nacido dormido con jersey de punto junto a una ventana, con la mano de su madre"></a>
       </div>
       <div class="fila">
-        <a class="foto-enlace" style="--r:1.25" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Perfil de un recién nacido dormido con jersey de punto, con una mano a su lado. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(6).jpg" alt="Perfil de un recién nacido dormido con jersey de punto, con una mano a su lado"></a>
-        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Manos de una pareja con anillos sobre la tripa de una embarazada. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%204/Sesi%C3%B3n%204%20familia%20y%20embarazo%20(25).jpg" alt="Manos de una pareja con anillos sobre la tripa de una embarazada"></a>
-        <a class="foto-enlace" style="--r:0.8" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Una madre besa en la frente a su bebé dormido. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%202/Sesi%C3%B3n%202%20familia%20(47).JPG" alt="Una madre besa en la frente a su bebé dormido"></a>
+        <a class="foto-enlace" style="--r:0.6667" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Detalle de la oreja y el pelo de un recién nacido con jersey de punto. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%203/Familia%20y%20RN%20sesi%C3%B3n%203%20%286%29.jpg" alt="Detalle de la oreja y el pelo de un recién nacido con jersey de punto"></a>
+        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Embarazada con las manos sobre la tripa, con la sombra de una flor. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%204/Sesion%20familia%20y%20embarazo%204%20%286%29.JPG" alt="Embarazada con las manos sobre la tripa, con la sombra de una flor"></a>
+        <a class="foto-enlace" style="--r:0.6667" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Una niña y un niño besan las mejillas de un bebé con peto de cuadros vichy, rodeado de manzanas. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%201/Familia%20sesion%201%20%2811%29.JPG" alt="Una niña y un niño besan las mejillas de un bebé con peto de cuadros vichy, rodeado de manzanas"></a>
       </div>
       <div class="fila">
-        <a class="foto-enlace" style="--r:0.8" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Pie de un recién nacido con calcetín blanco. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(19).jpg" alt="Pie de un recién nacido con calcetín blanco"></a>
-        <a class="foto-enlace" style="--r:0.8" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Pie de un recién nacido con los deditos, junto a un calcetín blanco. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(23).jpg" alt="Pie de un recién nacido con los deditos, junto a un calcetín blanco"></a>
-        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Recién nacido dormido junto a la mano de su madre, que lleva un anillo. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(27).jpg" alt="Recién nacido dormido junto a la mano de su madre, que lleva un anillo"></a>
+        <a class="foto-enlace" style="--r:0.6667" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Niño pequeño de espaldas con camisa de cuadros azul, jugando entre hojas secas. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%203/Sesion%203%20%2820%29.JPG" alt="Niño pequeño de espaldas con camisa de cuadros azul, jugando entre hojas secas"></a>
+        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Una pareja mira a su bebé en brazos mientras la madre le besa la frente. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%202/Familia%20sesi%C3%B3n%202%20%2813%29.jpg" alt="Una pareja mira a su bebé en brazos mientras la madre le besa la frente"></a>
+        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Pareja bailando abrazada entre árboles, al atardecer. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%204/Sesion%20familia%20y%20embarazo%204%20%2819%29.JPG" alt="Pareja bailando abrazada entre árboles, al atardecer"></a>
       </div>
       <div class="fila">
-        <a class="foto-enlace" style="--r:0.6667" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Pareja sonriéndose en el parque. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%204/Sesi%C3%B3n%204%20familia%20y%20embarazo%20(43).jpg" alt="Pareja sonriéndose en el parque"></a>
-        <a class="foto-enlace" style="--r:1.25" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Recién nacido con el ceño fruncido, apoyado sobre un brazo y mirando a cámara. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(4).jpg" alt="Recién nacido con el ceño fruncido, apoyado sobre un brazo y mirando a cámara"></a>
-        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Recién nacido que mira hacia un lado mientras agarra el dedo de su madre. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/Sesi%C3%B3n%203/Sesi%C3%B3n%203%20Familia%20y%20RN%20(17).jpg" alt="Recién nacido que mira hacia un lado mientras agarra el dedo de su madre"></a>
+        <a class="foto-enlace" style="--r:0.6667" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Una mujer ríe con la cara hacia arriba y las manos juntas con las de su pareja. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%204/Sesion%20familia%20y%20embarazo%204%20%2826%29.JPG" alt="Una mujer ríe con la cara hacia arriba y las manos juntas con las de su pareja"></a>
+        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Una madre sonríe mirando a su bebé, que lleva un lazo blanco y está en sus brazos, en el bosque. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%202/Familia%20sesi%C3%B3n%202%20%284%29.JPG" alt="Una madre sonríe mirando a su bebé, que lleva un lazo blanco y está en sus brazos, en el bosque"></a>
+        <a class="foto-enlace" style="--r:1.5" href="https://www.instagram.com/alexlucascaldera" target="_blank" rel="noopener noreferrer" aria-label="Un abuelo con gafas sonríe mirando a un bebé dormido con un lazo blanco en sus brazos. Abrir el Instagram de Alejandro de Lucas"><img loading="lazy" src="fotos/web/Familia/fotos%20color/Sesi%C3%B3n%202/Familia%20sesi%C3%B3n%202%20%2814%29.jpg" alt="Un abuelo con gafas sonríe mirando a un bebé dormido con un lazo blanco en sus brazos"></a>
       </div>
     </div>
 
@@ -95,10 +95,9 @@
     <!-- Tres botones, uno debajo de otro y a todo el ancho, separados por líneas negras: cada uno es un enlace a su página.
          Solo texto grande, sin fotos. Para cambiar el grosor de las líneas, mira --borde en estilos.css -->
     <section class="bloque-dividido">
-      <a class="bloque-mitad" href="pages/familia.html">Reportajes familiares</a>
-      <a class="bloque-mitad" href="pages/analogicas.html">Fotos analógicas</a>
-      <a class="bloque-mitad" href="pages/fotografia-de-autor.html">Fotografía de autor</a>
-      <a class="bloque-mitad" href="pages/por-que-blanco-y-negro.html">¿Por qué blanco y negro?</a>
+      <a class="bloque-mitad" href="pages/familia.html">Fotos a color</a>
+      <a class="bloque-mitad" href="pages/por-que-blanco-y-negro.html">Fotos en blanco y negro</a>
+      <a class="bloque-mitad" href="pages/fotografia-de-autor.html">Fotos de autor</a>
     </section>
 
     <!-- CONTACTO -->
